@@ -1,0 +1,58 @@
+:root{
+  --bg:#0b1712; --bg2:#0f221b; --card:#122a21; --line:rgba(201,162,39,.22);
+  --gold:#c9a227; --gold2:#e6c65c; --text:#f2efe6; --muted:#a9b6ae; --ok:#2f9e6b; --ko:#c14b3a;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:radial-gradient(1200px 600px at 50% -10%, #14342a 0%, var(--bg) 55%) fixed;
+  color:var(--text); font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  -webkit-font-smoothing:antialiased; padding-bottom:32px;
+}
+.top{display:flex;align-items:center;gap:12px;padding:18px 18px 8px;max-width:760px;margin:0 auto}
+.back{background:none;border:1px solid var(--line);color:var(--gold2);width:38px;height:38px;border-radius:12px;font-size:24px;line-height:1;cursor:pointer}
+.brand{display:flex;align-items:center;gap:12px}
+.mark{color:var(--gold);font-size:26px}
+h1{font-size:19px;margin:0;letter-spacing:.2px}
+#tagline{margin:2px 0 0;color:var(--muted);font-size:12.5px}
+main{max-width:760px;margin:0 auto;padding:10px 18px 0}
+.foot{max-width:760px;margin:28px auto 0;padding:0 18px;color:#7d8c84;font-size:11.5px;text-align:center}
+.hero{border:1px solid var(--line);background:linear-gradient(160deg,#123026,#0d1e18);border-radius:20px;padding:18px;margin:8px 0 18px}
+.hero h2{margin:0 0 6px;font-size:17px;color:var(--gold2)}
+.hero p{margin:0;color:var(--muted);font-size:13.5px}
+.list{display:grid;gap:12px}
+.card{display:block;width:100%;text-align:left;border:1px solid var(--line);background:var(--card);border-radius:18px;padding:16px;color:inherit;cursor:pointer;transition:transform .12s ease,border-color .2s}
+.card:active{transform:scale(.99)}
+.card.soon{opacity:.55;cursor:default}
+.card .tag{display:inline-block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+.card h3{margin:0 0 6px;font-size:16.5px}
+.card p{margin:0;color:var(--muted);font-size:13.5px}
+.badge{display:inline-block;margin-top:10px;font-size:12px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);color:var(--gold2)}
+.badge.done{background:rgba(47,158,107,.16);border-color:rgba(47,158,107,.5);color:#8fe0b6}
+.player{width:100%;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#000}
+video{display:block;width:100%;height:auto}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.chip{font-size:11.5px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:4px 10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:15px 18px;border-radius:16px;border:0;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1a1200;font-weight:700;font-size:15.5px;cursor:pointer;text-decoration:none}
+.btn.ghost{background:none;border:1px solid var(--line);color:var(--gold2);font-weight:600}
+.btn+.btn{margin-top:10px}
+.q-head{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:12.5px;margin:6px 0 10px}
+.bar{height:6px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden;margin-bottom:18px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--gold2));width:0;transition:width .25s}
+.q{font-size:17.5px;line-height:1.45;margin:0 0 16px;font-weight:600}
+.opt{display:block;width:100%;text-align:left;padding:14px 16px;border-radius:14px;border:1px solid var(--line);background:#10251d;color:var(--text);font-size:14.5px;margin-bottom:10px;cursor:pointer;line-height:1.4}
+.opt:disabled{cursor:default}
+.opt.good{border-color:rgba(47,158,107,.8);background:rgba(47,158,107,.16)}
+.opt.bad{border-color:rgba(193,75,58,.8);background:rgba(193,75,58,.14)}
+.why{margin:6px 0 18px;padding:14px 16px;border-radius:14px;background:#0f241c;border:1px solid var(--line);color:#cfe0d6;font-size:13.5px}
+.why b{color:var(--gold2)}
+.score{text-align:center;padding:22px 16px;border:1px solid var(--line);border-radius:22px;background:var(--card);margin-top:8px}
+.score .big{font-size:44px;font-weight:800;color:var(--gold2);line-height:1}
+.score .sub{color:var(--muted);margin:8px 0 0;font-size:13.5px}
+.msg{margin:14px 0 0;font-size:15px}
+.review{margin-top:18px;display:grid;gap:12px}
+.rev{border:1px solid rgba(193,75,58,.35);background:rgba(193,75,58,.07);border-radius:16px;padding:14px}
+.rev h4{margin:0 0 6px;font-size:14px}
+.rev p{margin:0;color:var(--muted);font-size:13px}
+.rev .right{color:#8fe0b6}
+.section-title{margin:22px 0 10px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
