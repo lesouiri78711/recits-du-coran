@@ -4,8 +4,9 @@ const EPISODES = [
     num: 1,
     title: "Âdam, l'origine",
     tag: "Épisode 1",
-    duration: "6 min 56",
+    duration: "6 min 56 + ouverture 37 s",
     video: "ep1.mp4",
+    opening: "ep1_ouverture.mp4",
     sources: ["Al-Baqara", "Al-A'raf", "Al-Hijr", "Tâ-Hâ", "Sâd"],
     resume: "La création d'Âdam, le refus d'Iblîs, la faute et le repentir : deux attitudes, deux issues.",
     quiz: [
