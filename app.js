@@ -59,7 +59,7 @@
     tagline.textContent = ep.tag;
     app.innerHTML =
       '<div class="player"><video id="v" controls playsinline preload="metadata" poster="">' +
-        '<source src="' + ep.video + '" type="video/mp4"></video></div>' +
+        '<source src="' + (ep.opening || ep.video) + '" type="video/mp4"></video></div>' +
       '<h2 style="margin:18px 0 4px;font-size:20px">' + ep.title + '</h2>' +
       '<div class="meta"><span class="chip">' + ep.duration + '</span>' +
         ep.sources.map(s => '<span class="chip">' + s + '</span>').join('') + '</div>' +
@@ -67,6 +67,16 @@
       '<button class="btn" id="q">Passer le quiz · 10 questions</button>' +
       (p ? '<div class="badge done" style="margin-top:14px">Meilleur score : ' + p.best + ' / ' + p.total + '</div>' : '');
     document.getElementById('q').onclick = () => go('#/quiz/' + id);
+    if (ep.opening) {
+      const v = document.getElementById('v');
+      v.addEventListener('ended', function once(){
+        v.removeEventListener('ended', once);
+        v.querySelector('source').src = ep.video;
+        v.load();
+        const pr = v.play();
+        if (pr && pr.catch) pr.catch(function(){});
+      });
+    }
   }
 
   function startQuiz(id, only){
